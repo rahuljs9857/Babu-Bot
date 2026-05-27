@@ -24,7 +24,6 @@ google-genai
 
 
 
-
   UW PICO 5.09                                     File: requirements.txt                                     Modified  
 
 streamlit
